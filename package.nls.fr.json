@@ -1,0 +1,15 @@
+{
+  "displayName": "Kenari Usage & Models",
+  "description": "Solde, quota et usage Kenari + OpenCode Console, et providers Kenari (plan/gratuit/hors forfait) pour OpenCode / OpenChamber.",
+  "command.show.title": "Kenari: Afficher l'usage",
+  "command.models.title": "Kenari: Catalogue des modèles",
+  "command.refresh.title": "Kenari: Rafraîchir",
+  "command.openDashboard.title": "Kenari: Ouvrir le dashboard",
+  "command.setApiKey.title": "Kenari: Définir la clé API",
+  "command.clearApiKey.title": "Kenari: Effacer la clé API",
+  "command.reloadKey.title": "Kenari: Recharger la clé depuis OpenCode",
+  "config.title": "Kenari Usage & Models",
+  "config.refreshInterval.description": "Intervalle de rafraîchissement, en secondes (minimum 30).",
+  "config.statusBarMode.description": "Ce que la barre d'état affiche : solde, quota, ou les deux.",
+  "config.syncProviderKeyFile.description": "Écrire la clé Kenari dans ~/.config/opencode/kenari.key (ou dossier config OpenCode) pour les providers générés par l'onglet Modèles. Désactiver pour éviter toute écriture de fichier."
+}

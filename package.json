@@ -1,0 +1,98 @@
+{
+  "name": "kenari-usage",
+  "displayName": "%displayName%",
+  "description": "%description%",
+  "version": "1.3.2",
+  "publisher": "shikakiben",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "kenariUsage.show",
+        "title": "%command.show.title%"
+      },
+      {
+        "command": "kenariUsage.models",
+        "title": "%command.models.title%"
+      },
+      {
+        "command": "kenariUsage.refresh",
+        "title": "%command.refresh.title%"
+      },
+      {
+        "command": "kenariUsage.openDashboard",
+        "title": "%command.openDashboard.title%"
+      },
+      {
+        "command": "kenariUsage.setApiKey",
+        "title": "%command.setApiKey.title%"
+      },
+      {
+        "command": "kenariUsage.clearApiKey",
+        "title": "%command.clearApiKey.title%"
+      },
+      {
+        "command": "kenariUsage.reloadKey",
+        "title": "%command.reloadKey.title%"
+      }
+    ],
+    "configuration": {
+      "title": "%config.title%",
+      "properties": {
+        "kenariUsage.refreshInterval": {
+          "type": "number",
+          "default": 60,
+          "minimum": 30,
+          "description": "%config.refreshInterval.description%"
+        },
+        "kenariUsage.statusBarMode": {
+          "type": "string",
+          "enum": [
+            "balance",
+            "quota",
+            "both"
+          ],
+          "default": "both",
+          "description": "%config.statusBarMode.description%"
+        },
+        "kenariUsage.syncProviderKeyFile": {
+          "type": "boolean",
+          "default": true,
+          "description": "%config.syncProviderKeyFile.description%"
+        }
+      }
+    }
+  },
+  "dependencies": {
+    "sql.js": "^1.15.1"
+  },
+  "icon": "icon.png",
+  "author": "Shikakiben",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Shikakiben/kenari-usage.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Shikakiben/kenari-usage/issues"
+  },
+  "homepage": "https://github.com/Shikakiben/kenari-usage#readme",
+  "keywords": [
+    "kenari",
+    "opencode",
+    "openchamber",
+    "usage",
+    "quota",
+    "balance",
+    "vscodium"
+  ]
+}

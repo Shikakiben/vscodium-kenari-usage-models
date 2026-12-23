@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!--
+    kenari k-mark, official geometry: lowercase "k" in Archivo ExtraBold (traced to a path,
+    no font dependency) + brick square accent (persegi), baseline-aligned.
+    Background kept for the VS Code icon, which is shown as-is.
+  -->
+  <rect width="512" height="512" rx="115" fill="#FBF6EE" />
+  <path
+    d="M 160.46,365 V 125.75 h 54.12 v 135.3 l 58.74,-69.96 h 63.36 L 274.97,260.06 338.99,365 h -61.71 l -38.61,-67.65 -24.09,23.43 V 365 Z"
+    fill="#241F1B" />
+  <rect x="328" y="309" width="56" height="56" fill="#B5362A" />
+</svg>
